@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:09090B,50:111827,100:0369A1&text=Muteeb%20Ur%20Rehman&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineering%20%7C%20AI%20%7C%20Full%20Stack%20Development&descAlignY=58&descSize=17" width="100%" />
@@ -124,7 +123,7 @@ Problem Solving
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muteeb25&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="90%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=muteeb25&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="90%" alt="GitHub Streak" />
 
 </div>
 
@@ -144,7 +143,7 @@ Problem Solving
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muteeb25&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muteeb25&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
@@ -154,7 +153,7 @@ Problem Solving
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=muteeb25&theme=algolia&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" width="100%" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=muteeb25&theme=algolia&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=6" width="100%" alt="GitHub Trophies" />
 
 </div>
 
