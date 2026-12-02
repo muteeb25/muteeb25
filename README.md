@@ -132,9 +132,7 @@ Problem Solving
 ## 🐍 Contribution Animation
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/muteeb25/muteeb25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
+  <img src="https://raw.githubusercontent.com/muteeb25/muteeb25/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </div>
 
 ---
